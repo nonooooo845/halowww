@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Question</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="background-anim">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span>
+    </div>
+
+    <div class="container">
+        
+        <div id="page1" class="card">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2Q1ZWRkOTI4OWI1ZWRkOTI4OWI1ZWRkOTI4OWI1ZWRkOTI4OWI1JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/MDJ9IbxxvDUQM/giphy.gif" alt="Cute Cat" class="hero-img">
+            <h1>Weekend ini kosong?</h1>
+            <p>Daripada bengong scroll TikTok, mending keluar yuk.</p>
+            <div class="btn-group">
+                <button id="yesBtn" onclick="mulaiProses()">Gas, ayo!</button>
+                <button id="noBtn" onmouseover="elak(this)" onclick="elak(this)">Gak ah, sibuk</button>
+            </div>
+        </div>
+
+        <div id="loadingPage" class="card hidden">
+            <div class="loader"></div>
+            <p id="loadingText" class="loading-text">Menghubungi dukun...</p>
+        </div>
+
+        <div id="page2" class="card hidden">
+            <img src="https://media.giphy.com/media/l0amJzVHIAfl7jMDos/giphy.gif" alt="Celebration" class="hero-img">
+            <h1>Nah gitu dong!</h1>
+            <p>Lagi mood makan apa nih kira-kira?</p>
+            <div class="options-grid">
+                <button class="option-btn" onclick="pilihKategori('random')">🍽️ Kulineran Acak</button>
+                <button class="option-btn" onclick="pilihKategori('western')">🍔 Western</button>
+                <button class="option-btn" onclick="pilihKategori('lokal')">🥘 Lokal Pride</button>
+                <button class="option-btn" onclick="pilihKategori('kopi')">☕ Ngopi Santai</button>
+                <button class="option-btn full-width" onclick="pilihKategori('terserah')">🎲 Terserah Kamu</button>
+            </div>
+        </div>
+
+        <div id="page3" class="card hidden">
+            <img id="resultImg" src="" alt="Result" class="hero-img">
+            <h1 id="resultTitle">Mencari...</h1>
+            <p id="resultDesc">Tunggu sebentar ya.</p>
+            
+            <div id="finalBtnGroup" class="btn-group hidden">
+                <button id="waBtn" onclick="lanjutKeWA()">Gas, Kabarin!</button>
+                <button class="secondary-btn" onclick="kembaliKeMenu()">Ganti Menu Aja</button>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
